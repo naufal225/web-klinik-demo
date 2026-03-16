@@ -47,7 +47,7 @@ export function HeroSection() {
         <section id="home" className="relative isolate overflow-hidden pt-8">
             <img
                 src={homeMedia.hero}
-                alt="Area klinik yang bersih, modern, dan profesional"
+                alt="Dokter berkonsultasi dengan pasien di ruang klinik yang tertata"
                 className="absolute inset-0 h-full w-full object-cover"
                 loading="eager"
                 decoding="async"
@@ -150,7 +150,7 @@ export function HeroSection() {
                     className="hidden rounded-4xl border border-white/15 bg-white/10 p-6 text-white shadow-[0_20px_50px_-34px_rgba(0,0,0,0.5)] backdrop-blur-xl lg:block"
                     variants={itemVariants}
                 >
-                     {/* <motion.ul
+                    {/* <motion.ul
                         className="grid gap-3 text-sm text-white/80"
                         variants={itemVariants}
                     >

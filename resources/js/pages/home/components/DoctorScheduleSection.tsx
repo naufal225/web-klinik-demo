@@ -80,7 +80,7 @@ export function DoctorScheduleSection({ doctors }: DoctorScheduleSectionProps) {
                     <div className="overflow-hidden rounded-[1.8rem] border border-[#294653] bg-[#142731] p-3 shadow-[0_20px_48px_-30px_rgba(0,0,0,0.45)]">
                         <img
                             src={homeMedia.schedules}
-                            alt="Koridor klinik yang bersih dan tertata"
+                            alt="Ruang pemeriksaan klinik yang nyata dan rapi"
                             className="h-[240px] w-full rounded-[1.25rem] object-cover"
                             loading="lazy"
                             decoding="async"

@@ -48,7 +48,7 @@ export function CtaSection({ whatsappUrl }: CtaSectionProps) {
                         <div className="overflow-hidden rounded-[1.75rem] border border-white/10 bg-white/8 p-3 backdrop-blur">
                             <img
                                 src={homeMedia.cta}
-                                alt="Dokter profesional siap membantu konsultasi pasien"
+                                alt="Dokter sedang memberikan konsultasi awal kepada pasien"
                                 className="h-full min-h-[280px] w-full rounded-[1.25rem] object-cover"
                                 loading="lazy"
                                 decoding="async"

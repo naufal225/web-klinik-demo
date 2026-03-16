@@ -89,7 +89,7 @@ export function TestimonialsSection({
                     <div className="overflow-hidden rounded-[1.8rem] border border-[#dbe8e4] bg-white p-3 shadow-[0_16px_38px_-28px_rgba(17,64,70,0.4)]">
                         <img
                             src={homeMedia.testimonials}
-                            alt="Dokter memberikan pelayanan hangat kepada pasien"
+                            alt="Dokter mendampingi pasien dengan penjelasan yang hangat"
                             className="h-[240px] w-full rounded-[1.25rem] object-cover"
                             loading="lazy"
                             decoding="async"

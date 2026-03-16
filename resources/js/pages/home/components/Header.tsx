@@ -79,7 +79,7 @@ const Header = ({ clinicName, homeRoute }: HeaderProps) => {
                             key={link.name}
                             href={link.href}
                             className={[
-                                'text-sm font-medium transition',
+                                'nav-link-underline inline-flex items-center text-sm font-medium transition',
                                 isSolid
                                     ? 'text-[var(--ink-2)] hover:text-[var(--brand-1)]'
                                     : 'text-white/90 drop-shadow-[0_2px_12px_rgba(0,0,0,0.35)] hover:text-white',
