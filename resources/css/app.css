@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+
+@theme {
+    --font-sans:
+        'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+}
+
+:root {
+    --surface-0: #f9fcfb;
+    --surface-1: #ffffff;
+    --surface-2: #eef7f5;
+    --ink-1: #122028;
+    --ink-2: #3f5560;
+    --brand-1: #0f766e;
+    --brand-2: #115e59;
+    --warm-accent: #c1863f;
+    --line-soft: #d6e5e1;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(circle at 85% -10%, #dff5ef 0%, transparent 42%),
+        radial-gradient(circle at -10% 85%, #f8e9d5 0%, transparent 34%),
+        var(--surface-0);
+    color: var(--ink-1);
+    overflow-x: hidden;
+}
+
+section[id] {
+    scroll-margin-top: 6.5rem;
+}
+
+.premium-container {
+    margin-inline: auto;
+    width: 100%;
+    max-width: 74rem;
+    padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+    .premium-container {
+        padding-inline: 1.5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .premium-container {
+        padding-inline: 2rem;
+    }
+}
+
+.section-eyebrow {
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+::view-transition-group(*),
+::view-transition-old(*),
+::view-transition-new(*) {
+    animation-duration: 0.25s;
+    animation-timing-function: cubic-bezier(0.19, 1, 0.22, 1);
+}
