@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowUpRightIcon } from './HomeIcons';
+import { ArrowUpRightIcon, ShieldCheckIcon } from './HomeIcons';
 import { homeMedia } from './homeMedia';
 
 const metrics = [
@@ -13,12 +13,6 @@ const highlights = [
     'Area tindakan dan konsultasi yang tertata bersih',
     'Informasi layanan dan jadwal lebih mudah dipahami pasien',
 ];
-
-// const trustPoints = [
-//     'Administrasi lebih rapi untuk pasien baru maupun pasien lama.',
-//     'Informasi layanan, fasilitas, dan jadwal dokter mudah ditemukan.',
-//     'Visual klinik yang lebih bersih membantu membangun rasa percaya.',
-// ];
 
 const containerVariants = {
     hidden: { opacity: 0, y: 24 },
@@ -74,7 +68,7 @@ export function HeroSection() {
                     </motion.p>
 
                     <motion.h1
-                        className="max-w-3xl text-4xl leading-[1.08] font-extrabold tracking-[-0.03em] text-white md:text-5xl lg:text-6xl"
+                        className="font-heading max-w-3xl text-4xl leading-[1.08] font-extrabold tracking-[-0.03em] text-white md:text-5xl lg:text-6xl"
                         variants={itemVariants}
                     >
                         Perawatan medis hangat, bersih, dan profesional untuk
@@ -127,46 +121,30 @@ export function HeroSection() {
                         </a>
                     </motion.div>
 
-                    {/* <div className="grid gap-3 pt-2 sm:grid-cols-3">
+                    <motion.div
+                        className="grid grid-cols-3 gap-3 lg:hidden"
+                        variants={itemVariants}
+                    >
                         {metrics.map((metric) => (
-                            <motion.div
+                            <div
                                 key={metric.label}
-                                className="rounded-2xl border border-white/15 bg-white/10 px-4 py-4 backdrop-blur"
-                                whileHover={{ y: -3 }}
-                                transition={{ duration: 0.2 }}
+                                className="rounded-2xl border border-white/15 bg-white/10 px-3 py-3 text-center backdrop-blur"
                             >
-                                <p className="text-xs text-white/70">
-                                    {metric.label}
-                                </p>
-                                <p className="mt-1 text-xl font-bold tracking-tight text-white">
+                                <p className="text-base font-bold text-white sm:text-xl">
                                     {metric.value}
                                 </p>
-                            </motion.div>
+                                <p className="mt-0.5 text-[10px] leading-tight text-white/70 sm:text-[11px]">
+                                    {metric.label}
+                                </p>
+                            </div>
                         ))}
-                    </div> */}
+                    </motion.div>
                 </motion.div>
 
                 <motion.aside
                     className="hidden rounded-4xl border border-white/15 bg-white/10 p-6 text-white shadow-[0_20px_50px_-34px_rgba(0,0,0,0.5)] backdrop-blur-xl lg:block"
                     variants={itemVariants}
                 >
-                    {/* <motion.ul
-                        className="grid gap-3 text-sm text-white/80"
-                        variants={itemVariants}
-                    >
-                        {highlights.map((highlight) => (
-                            <li
-                                key={highlight}
-                                className="flex items-start gap-3 rounded-2xl border border-white/15 bg-white/10 px-4 py-3 shadow-[0_18px_42px_-34px_rgba(0,0,0,0.45)] backdrop-blur"
-                            >
-                                <span className="mt-1 inline-flex h-5 w-5 items-center justify-center rounded-full bg-white/20 text-[11px] font-bold text-white">
-                                    +
-                                </span>
-                                <span>{highlight}</span>
-                            </li>
-                        ))}
-                    </motion.ul> */}
-
                     <div className="grid gap-3 pt-2 sm:grid-cols-3">
                         {metrics.map((metric) => (
                             <motion.div
@@ -184,49 +162,25 @@ export function HeroSection() {
                             </motion.div>
                         ))}
                     </div>
-                    {/* <div className="flex items-center gap-3">
-                        <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-white/15 text-white">
-                            <ShieldCheckIcon className="h-5 w-5" />
-                        </span>
-                        <div>
-                            <p className="text-sm font-semibold tracking-[0.18em] text-white/70 uppercase">
-                                Kesan Pertama
-                            </p>
-                            <h2 className="mt-1 text-2xl leading-tight font-bold">
-                                Website klinik yang terasa lebih meyakinkan
-                            </h2>
-                        </div>
-                    </div>
-
-                    <p className="mt-5 text-sm leading-relaxed text-white/75">
-                        Tampilan yang bersih membantu calon pasien memahami
-                        kualitas pelayanan sebelum mereka datang ke klinik.
-                    </p>
-
-                    <div className="mt-6 space-y-3">
-                        {trustPoints.map((point) => (
-                            <div
-                                key={point}
-                                className="rounded-2xl border border-white/10 bg-[#0b1820]/40 px-4 py-4"
-                            >
-                                <p className="text-sm leading-relaxed text-white/80">
-                                    {point}
-                                </p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <div className="mt-6 rounded-2xl border border-white/10 bg-[#09131a]/45 px-4 py-4">
-                        <p className="text-xs font-semibold tracking-[0.18em] text-white/65 uppercase">
-                            Fokus Utama
-                        </p>
-                        <p className="mt-2 text-base font-semibold text-white">
-                            Informasi yang jelas, ruang yang tertata, dan kesan
-                            profesional sejak halaman pertama.
-                        </p>
-                    </div> */}
                 </motion.aside>
             </motion.div>
+
+            <div className="relative z-10 mt-auto border-b border-[#e2ece8] bg-white py-6">
+                <div className="premium-container flex flex-wrap items-center justify-center gap-4 md:gap-8">
+                    <div className="flex items-center gap-2 rounded-full border border-[var(--line-soft)] bg-[var(--surface-2)] px-4 py-2 font-heading text-base font-bold text-[var(--ink-2)]">
+                        <ShieldCheckIcon className="h-4 w-4 shrink-0 text-[var(--brand-1)]" />
+                        KEMENKES RI
+                    </div>
+                    <div className="flex items-center gap-2 rounded-full border border-[var(--line-soft)] bg-[var(--surface-2)] px-4 py-2 font-heading text-base font-bold text-[var(--ink-2)]">
+                        <ShieldCheckIcon className="h-4 w-4 shrink-0 text-[var(--brand-1)]" />
+                        BPJS KESEHATAN
+                    </div>
+                    <div className="flex items-center gap-2 rounded-full border border-[var(--line-soft)] bg-[var(--surface-2)] px-4 py-2 font-heading text-base font-bold text-[var(--ink-2)]">
+                        <ShieldCheckIcon className="h-4 w-4 shrink-0 text-[var(--brand-1)]" />
+                        10.000+ PASIEN TERLAYANI
+                    </div>
+                </div>
+            </div>
         </section>
     );
 }

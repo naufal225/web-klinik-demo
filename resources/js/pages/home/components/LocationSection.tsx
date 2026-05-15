@@ -87,7 +87,7 @@ export function LocationSection({ setting }: LocationSectionProps) {
                     </div>
 
                     <div className="grid  gap-6 p-4 sm:p-5 md:p-7 lg:grid-cols-[0.92fr_1.08fr] lg:gap-8 lg:p-8">
-                        <div className="order-2 min-w-0 space-y-5 lg:order-2">
+                        <div className="order-2 min-w-0 space-y-5">
                             <div className="rounded-[1.75rem] border border-[#dbe8e4] bg-[linear-gradient(135deg,#f7fcfa_0%,#edf7f4_65%,#f7efe3_100%)] p-5 shadow-[0_16px_38px_-34px_rgba(17,64,70,0.35)]">
                                 <p className="section-eyebrow text-xs font-semibold text-[var(--brand-1)]">
                                     Informasi Lanjutan
@@ -149,7 +149,7 @@ export function LocationSection({ setting }: LocationSectionProps) {
                             </div>
                         </div>
 
-                        <div className="order-1 min-w-0 lg:order-1">
+                        <div className="order-1 min-w-0">
                             <p className="section-eyebrow text-xs font-semibold text-[var(--brand-1)]">
                                 Kontak Klinik
                             </p>

@@ -38,6 +38,17 @@ export function ArticlesSection({ articles }: ArticlesSectionProps) {
                     </h2>
                 </div>
 
+                {articles.length === 0 ? (
+                    <article className="rounded-3xl border border-dashed border-[#d0dfdb] bg-white px-6 py-12 text-center shadow-[0_12px_30px_-28px_rgba(17,64,70,0.35)]">
+                        <p className="text-base font-semibold text-[var(--ink-1)]">
+                            Belum ada artikel tersedia
+                        </p>
+                        <p className="mt-2 text-sm text-[var(--ink-2)]">
+                            Artikel kesehatan akan segera hadir.
+                        </p>
+                    </article>
+                ) : null}
+
                 <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
                     {articles.map((article) => (
                         <article

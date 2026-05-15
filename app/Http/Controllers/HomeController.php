@@ -95,6 +95,9 @@ class HomeController extends Controller
             ];
         });
 
-        return Inertia::render('home', $homeData);
+        return Inertia::render('home', [
+            ...$homeData,
+            'clinicTodayDay' => now('Asia/Jakarta')->englishDayOfWeek,
+        ]);
     }
 }

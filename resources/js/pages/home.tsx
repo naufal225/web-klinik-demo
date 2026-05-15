@@ -2,6 +2,7 @@ import { Head } from '@inertiajs/react';
 import { home as homeRoute } from '@/routes';
 import type { Article, Doctor, Service, Setting, Testimonial } from '@/types';
 import { ArticlesSection } from './home/components/ArticlesSection';
+import { CtaSection } from './home/components/CtaSection';
 import { DoctorScheduleSection } from './home/components/DoctorScheduleSection';
 import { DoctorsSection } from './home/components/DoctorsSection';
 import { FacilitiesSection } from './home/components/FacilitiesSection';
@@ -19,6 +20,7 @@ type HomePageProps = {
     articles: Article[];
     testimonials: Testimonial[];
     setting: Setting;
+    clinicTodayDay: string;
 };
 
 const normalizePhoneNumber = (phone: string): string => {
@@ -41,6 +43,7 @@ export default function Home({
     articles,
     testimonials,
     setting,
+    clinicTodayDay,
 }: HomePageProps) {
     const whatsappNumber = normalizePhoneNumber(
         setting?.whatsapp ?? '081234567890',
@@ -90,30 +93,51 @@ export default function Home({
                 <link rel="preconnect" href="https://fonts.bunny.net" />
                 <link rel="dns-prefetch" href="https://fonts.bunny.net" />
                 <link
-                    href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800"
+                    rel="preload"
+                    href="https://fonts.bunny.net/css?family=inter:400,500,600,700|playfair-display:600,700,800"
+                    as="style"
+                />
+                <link
+                    href="https://fonts.bunny.net/css?family=inter:400,500,600,700|playfair-display:600,700,800"
                     rel="stylesheet"
                 />
                 <script type="application/ld+json">{structuredData}</script>
             </Head>
 
             <div className="min-h-screen text-(--ink-1)">
+                <div className="fixed top-0 z-[60] w-full bg-[#0d1820] py-2 text-center text-xs text-white/80 md:text-sm">
+                    Ini adalah website demo &mdash; ingin website seperti ini untuk klinik Anda?{' '}
+                    <a
+                        href={whatsappUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="font-semibold text-[#77d4cb] underline underline-offset-2 hover:text-white transition-colors"
+                    >
+                        Hubungi kami
+                    </a>
+                </div>
+
                 <a
                     href="#main-content"
-                    className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z60 focus:rounded-md focus:bg-[var(--ink-1)] focus:px-3 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+                    className="focus:z60 sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:rounded-md focus:bg-[var(--ink-1)] focus:px-3 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
                 >
                     Lewati ke konten utama
                 </a>
 
                 <Header clinicName={clinicName} homeRoute={homeRoute} />
 
-                <main id="main-content" className="pb-24 md:pb-10">
+                <main id="main-content" className="mt-9 pb-24 md:pb-10">
                     <HeroSection />
                     <ServicesSection services={services} />
                     <FacilitiesSection />
-                    <DoctorScheduleSection doctors={doctors} />
+                    <DoctorScheduleSection
+                        doctors={doctors}
+                        clinicTodayDay={clinicTodayDay}
+                    />
                     <DoctorsSection doctors={doctors} />
                     <TestimonialsSection testimonials={testimonials} />
                     <ArticlesSection articles={articles} />
+                    <CtaSection whatsappUrl={whatsappUrl} />
                     <LocationSection setting={setting} />
                 </main>
 

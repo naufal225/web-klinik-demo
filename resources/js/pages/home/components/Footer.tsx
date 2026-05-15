@@ -51,7 +51,7 @@ export function Footer({ clinicName, services, setting }: FooterProps) {
     return (
         <footer className="border-t border-[#12232b] bg-[#0d1820] py-12 text-white">
             <div className="premium-container">
-                <div className="grid gap-8 lg:grid-cols-[1.05fr_0.8fr_0.8fr_1fr]">
+                <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.05fr_0.8fr_0.8fr_1fr]">
                     <div className="max-w-sm">
                         <div className="flex items-center gap-3">
                             <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--brand-1)] text-white shadow-lg shadow-[#0f766e30]">
@@ -146,6 +146,10 @@ export function Footer({ clinicName, services, setting }: FooterProps) {
                         Website klinik yang lebih profesional untuk membangun
                         trust calon pasien.
                     </p>
+                </div>
+
+                <div className="mt-4 text-center text-xs text-white/40">
+                    <p>Demo website oleh Naufal Web Studio | @naufalwebstudio</p>
                 </div>
             </div>
         </footer>

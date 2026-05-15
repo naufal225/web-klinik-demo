@@ -5,21 +5,23 @@
 
 @theme {
     --font-sans:
-        'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif,
+        'Inter', ui-sans-serif, system-ui, sans-serif,
         'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
         'Noto Color Emoji';
+    --font-heading:
+        'Playfair Display', ui-serif, serif;
 }
 
 :root {
-    --surface-0: #f9fcfb;
+    --surface-0: #f8fafc;
     --surface-1: #ffffff;
-    --surface-2: #eef7f5;
-    --ink-1: #122028;
-    --ink-2: #3f5560;
-    --brand-1: #0f766e;
-    --brand-2: #115e59;
-    --warm-accent: #c1863f;
-    --line-soft: #d6e5e1;
+    --surface-2: #f1f5f9;
+    --ink-1: #0f172a;
+    --ink-2: #334155;
+    --brand-1: #0d9488;
+    --brand-2: #0f766e;
+    --warm-accent: #d97706;
+    --line-soft: #e2e8f0;
 }
 
 html {

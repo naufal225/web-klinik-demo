@@ -16,9 +16,9 @@ class SettingSeeder extends Seeder
             ['clinic_name' => 'Klinik Pratama Sehat Keluarga'],
             [
                 'clinic_name' => 'Klinik Pratama Sehat Keluarga',
-                'address' => 'Jl Raya Bekasi No 18, Bekasi',
-                'phone' => '021-88997766',
-                'whatsapp' => '081234567890',
+                'address' => 'Jl Raya ABC No 18, Bekasi',
+                'phone' => '088971155133',
+                'whatsapp' => '088971155133',
                 'email' => 'info@kliniksehatbekasi.com',
                 'instagram_url' => 'https://www.instagram.com/kliniksehatkeluarga',
                 'x_url' => 'https://x.com/kliniksehatid',

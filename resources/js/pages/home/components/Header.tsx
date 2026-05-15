@@ -40,7 +40,7 @@ const Header = ({ clinicName, homeRoute }: HeaderProps) => {
     return (
         <header
             className={[
-                'fixed inset-x-0 top-0 z-50 transition-all duration-300',
+                'fixed inset-x-0 top-9 z-50 transition-all duration-300',
                 isSolid
                     ? 'border-b border-[#dbe8e4] bg-white/95 shadow-[0_16px_36px_-30px_rgba(18,32,40,0.5)] backdrop-blur-xl'
                     : 'border-b border-white/10 bg-transparent',
@@ -90,6 +90,13 @@ const Header = ({ clinicName, homeRoute }: HeaderProps) => {
                     ))}
                 </nav>
 
+                <a
+                    href="#contact"
+                    className="hidden items-center rounded-full bg-[var(--brand-1)] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[var(--brand-2)] lg:inline-flex"
+                >
+                    Buat Janji
+                </a>
+
                 <button
                     type="button"
                     className={[
@@ -99,7 +106,7 @@ const Header = ({ clinicName, homeRoute }: HeaderProps) => {
                             : 'border-white/20 bg-white/10 text-white backdrop-blur',
                     ].join(' ')}
                     onClick={() => setIsMobileMenuOpen((value) => !value)}
-                    aria-label="Buka menu navigasi"
+                    aria-label={isMobileMenuOpen ? 'Tutup menu navigasi' : 'Buka menu navigasi'}
                 >
                     {isMobileMenuOpen ? (
                         <CloseIcon className="h-5 w-5" />
@@ -112,6 +119,13 @@ const Header = ({ clinicName, homeRoute }: HeaderProps) => {
             {isMobileMenuOpen ? (
                 <div className="border-t border-[var(--line-soft)] bg-white md:hidden">
                     <div className="premium-container space-y-1 py-3">
+                        <a
+                            href="#contact"
+                            className="mb-2 block w-full rounded-xl bg-[var(--brand-1)] px-4 py-3 text-center text-sm font-semibold text-white transition hover:bg-[var(--brand-2)]"
+                            onClick={() => setIsMobileMenuOpen(false)}
+                        >
+                            Buat Janji
+                        </a>
                         {navLinks.map((link) => (
                             <a
                                 key={link.name}
